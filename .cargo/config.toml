@@ -1,0 +1,2 @@
+[alias]
+d = "run --release --bin"
